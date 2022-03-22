@@ -1,1 +1,0 @@
-Add A record for _ipddocker.arcapps.org_ pointing the public IP 
