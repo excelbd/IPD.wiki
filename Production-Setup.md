@@ -4,4 +4,5 @@
 * [Docker Swarm Setup](https://github.com/excelbd/IPD/wiki/Docker-Swarm-Setup)
 * [Traefik Setup](https://github.com/excelbd/IPD/wiki/Traefik-Setup)
 * [Portainer Setup](https://github.com/excelbd/IPD/wiki/Portainer-Setup)
-* [Configure Project API](https://github.com/excelbd/IPD/wiki/Configure-Project-API)
+* [Configure Project API Part](https://github.com/excelbd/IPD/wiki/Configure-Project-API)
+* [Configure Project WEB Part](https://github.com/excelbd/IPD/wiki/Configure-Project-WEB)
