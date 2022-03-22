@@ -60,7 +60,7 @@
 ## Configure Properties 
 * `cd Properties`
 * `nano launchSettings.json`
-* Change this two line of code 
+* Change this line of code 
 
 `"sslPort":0`
 
