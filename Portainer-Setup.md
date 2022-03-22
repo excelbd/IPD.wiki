@@ -12,4 +12,4 @@
 * docker stack ps portainer
 
 
-[Next](https://github.com/excelbd/IPD/wiki/Traefik-Proxy-with-HTTPS--Setup)
+[Next](#)
