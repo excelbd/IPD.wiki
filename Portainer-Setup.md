@@ -10,3 +10,6 @@
 * // to update/install the portainer to the community edition, edit the yaml and change portainer image tag to portainer/portainer-ce and deploy the stack.
 * docker stack deploy -c portainer.yml portainer
 * docker stack ps portainer
+
+
+[Next](https://github.com/excelbd/IPD/wiki/Traefik-Proxy-with-HTTPS--Setup)
