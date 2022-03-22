@@ -1,0 +1,102 @@
+using IPD.Infrastructure;
+using IPD.Infrastructure.Contracts;
+using IPD.Infrastructure.Repositories;
+using IPD.Infrastructure.Sql;
+using Microsoft.AspNetCore.Cors.Infrastructure;
+using Microsoft.EntityFrameworkCore;
+using Serilog;
+using System.Text.Json.Serialization;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+ConfigurationManager configuration = builder.Configuration;
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddControllers().AddJsonOptions(options =>
+  options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles
+);
+
+builder.Services.AddSwaggerGen();
+builder.Services.AddCors(o =>
+{
+    o.AddPolicy("AllowAll", new CorsPolicyBuilder()
+                    .AllowAnyHeader()
+                    .AllowAnyMethod()
+                    .SetIsOriginAllowed(origin => true)
+                    .AllowCredentials()
+                    .Build());
+});
+
+
+// Define Environment Variable for SQL Server Configuration
+
+var server = builder.Configuration["DB_SERVER"];
+var port = builder.Configuration["DB_PORT"];
+var user = builder.Configuration["DB_USER"];
+var password = builder.Configuration["PASSWORD"];
+var database = builder.Configuration["DATABASE_NAME"];
+var ServerUrl = $"Server={server}, {port};Initial Catalog={database};User ID={user};Password={password}";
+
+builder.Services.AddDbContext<DataContext>(x => x.UseSqlServer(ServerUrl));
+
+builder.Services.AddTransient(typeof(IRepository<>), typeof(Repository<>));
+builder.Services.AddTransient<IUserAccountRepository, UserAccountRepository>();
+builder.Services.AddTransient<IFacilityRepository, FacilityRepository>();
+builder.Services.AddTransient<IRecoveryRequestRepository, RecoveryRequestRepository>();
+builder.Services.AddTransient<IRegionRepository, RegionRepository>();
+builder.Services.AddTransient<IUserRightRepository, UserRightRepository>();
+builder.Services.AddTransient<IChiefdomsRepository, ChiefdomsRepository>();
+builder.Services.AddTransient<ITinkhundlaRepository, TinkhundlaRepository>();
+builder.Services.AddTransient<ICountriesRepository, CountriesRepository>();
+builder.Services.AddTransient<IPatientsRepository, PatientsRepository>();
+builder.Services.AddTransient<IAdmissionRepository, AdmissionRepository>();
+builder.Services.AddTransient<IVitalRepository, VitalRepository>();
+builder.Services.AddTransient<IDiabeticProfileRepository, DiabeticProfileRepository>();
+builder.Services.AddTransient<INursingCareRepository, NursingCareRepository>();
+builder.Services.AddTransient<IDoctorsNoteRepository, DoctorsNoteRepository>();
+builder.Services.AddTransient<IReferralsRepository, ReferralsRepository>();
+builder.Services.AddTransient<ISurgeriesRepository, SurgeriesRepository>();
+builder.Services.AddTransient<IPostSurgeriesReposity, PostSurgeriesReposity>();
+builder.Services.AddTransient<ISurgeryTypesRepository, SurgeryTypesRepository>();
+builder.Services.AddTransient<ISurgicalProceduresRepository, SurgicalProceduresRepository>();
+builder.Services.AddTransient<IDischargeRepository, DischargeRepository>();
+builder.Services.AddTransient<IDropdown, Dropdown>();
+builder.Services.AddTransient<ILogin, Login>();
+builder.Services.AddTransient<IPinSearchRepository, PinSearchRepository>();
+builder.Services.AddTransient<ISearch, Search>();
+builder.Services.AddTransient<IDischargeRepository, DischargeRepository>();
+builder.Services.AddTransient<IDischargeStatusRepository, DischargeStatusRepository>();
+builder.Services.AddTransient<IUnitOfWork, UnitOfWork>();
+//builder.Services.AddTransient<IDeathCertificateRepository, DeathCertificateRepository>();
+builder.Host.UseSerilog((ctx, lc) => lc
+        .WriteTo.Console()
+        .ReadFrom.Configuration(ctx.Configuration));
+
+var app = builder.Build();
+
+//Call Dynamic Service To Migrate Database Considering the apps Entity
+IPD.Api.Services.DatabaseManagementService.MigrationInitialisation(app);
+
+// Configure the HTTP request pipeline.
+if (app.Environment.IsDevelopment())
+{
+    app.UseDeveloperExceptionPage();
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+//app.UseHttpsRedirection();
+app.UseRouting();
+app.UseAuthorization();
+app.UseCors("AllowAll");
+app.UseSerilogRequestLogging();
+app.UseEndpoints(endpoints =>
+{
+    endpoints.MapControllers();
+});
+app.Run();
+
+internal record WeatherForecast(DateTime Date, int TemperatureC, string? Summary)
+{
+    public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
+}
