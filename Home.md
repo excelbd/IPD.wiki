@@ -1,3 +1,3 @@
 * [Development Setup](#)
 
-* [Production Setup](https://github.com/excelbd/IPD/wiki/Add-A-record)
+* [Production Setup](https://github.com/excelbd/IPD/wiki/Production-Setup)
