@@ -67,11 +67,11 @@
 `"ASPNETCORE_ENVIRONMENT": "Production"`
 
 `"applicationUrl": "http://ipd-api"`
-* Now Save and Exit
+* Save and Exit
 * `cd ..`
 
 ## Create Docker file Make sure to file name should be like this `Dockerfile` 
 * `touch Dockerfile`
 * `nano Dockerfile`
 * Past the following Coder from [here](https://github.com/excelbd/IPD/wiki/Dockerfile-For-API)
-* Now Save & Exit
+* Save & Exit
