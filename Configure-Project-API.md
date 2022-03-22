@@ -64,6 +64,8 @@
 
 `"sslPort":0`
 
+`"ASPNETCORE_ENVIRONMENT": "Production"`
+
 `"applicationUrl": "http://ipd-api"`
 * Now Save and Exit
 * `cd ..`
