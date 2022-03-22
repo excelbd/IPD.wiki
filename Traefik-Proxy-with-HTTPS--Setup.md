@@ -17,3 +17,6 @@
 * docker stack deploy -c traefik-host.yml traefik
 * docker stack ps traefik
 
+
+[Next](https://github.com/excelbd/IPD/wiki/Portainer-Setup)
+
