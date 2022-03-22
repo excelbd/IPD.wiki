@@ -30,3 +30,21 @@
 `"sslPort":0`
 
 `"ASPNETCORE_ENVIRONMENT": "Production"`
+* Save and Exit
+* `cd ..`
+
+## Change Application BASE URL 
+* `nano appsettings.json`
+
+`"BaseUrl": "http://ipd-api/api"`
+
+* Save and Exit
+
+## Create Docker file Make sure to file name should be like this `Dockerfile` 
+* `touch Dockerfile`
+* `nano Dockerfile`
+* Past the following Coder from [here](https://github.com/excelbd/IPD/wiki/Dockerfile-For-WEB)
+* Save & Exit
+
+
+
