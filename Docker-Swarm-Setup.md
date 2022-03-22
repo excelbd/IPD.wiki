@@ -35,4 +35,4 @@
 
 
 
-[Next](https://github.com/excelbd/IPD/wiki/Traefik-Proxy-with-HTTPS--Setup)
+[Next](https://github.com/excelbd/IPD/wiki/Portainer-Setup)
