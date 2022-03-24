@@ -7,3 +7,4 @@
 
 **Once you download & install everything then we are ready to develop**
 
+[Next](https://github.com/excelbd/IPD/wiki/Clone-Repo-&-Prepare-to-work)
