@@ -43,19 +43,7 @@
 
 **Once you have done everything the file look like this [Program.cs](https://github.com/excelbd/IPD/wiki/Program.cs). Now Save and exit**
 
-## Create a Json File for Production Setup
-* `touch appsettings.Production.json `
-* `nano appsettings.Production.json `
-* past the following code then save and exit
 
-`{`
-  `"Logging": {`
-    `"LogLevel": {`
-      `"Default": "Information",`
-      `"Microsoft.AspNetCore": "Warning"`
-    `}`
-  `}`
-`}`
 
 ## Configure Properties 
 * `cd Properties`
@@ -64,9 +52,7 @@
 
 `"sslPort":0`
 
-`"ASPNETCORE_ENVIRONMENT": "Production"`
-
-`"applicationUrl": "http://ipd-api"`
+`"applicationUrl": "http://localhost:8032/"` 
 * Save and Exit
 * `cd ..`
 
@@ -87,19 +73,7 @@
 `//app.UseHttpsRedirection();`
 * Save & Exit
 
-## Create a Json File for Production Setup
-* `touch appsettings.Production.json `
-* `nano appsettings.Production.json `
-* past the following code then save and exit
 
-`{`
-  `"Logging": {`
-    `"LogLevel": {`
-      `"Default": "Information",`
-      `"Microsoft.AspNetCore": "Warning"`
-    `}`
-  `}`
-`}`
 
 ## Configure Properties 
 * `cd Properties`
@@ -108,7 +82,6 @@
 
 `"sslPort":0`
 
-`"ASPNETCORE_ENVIRONMENT": "Production"`
 * Save and Exit
 * `cd ..`
 
