@@ -2,5 +2,5 @@
 
 [Prerequisite](https://github.com/excelbd/IPD/wiki/Prerequisite)
 
-[Clone Repo & Prepare to work](#)
+[Clone Repo & Prepare to work](https://github.com/excelbd/IPD/wiki/Clone-Repo-&-Prepare-to-work)
 
