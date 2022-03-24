@@ -23,7 +23,7 @@
 * `docker push` -> this command push our images into docker hub
 * `excelazmin` -> after that we need to define username of our docker hub which is for me `excelazmin` then `/` 
 * `ipd-web` -> this is our image name
-* `v0.0.1` -> this is the version or our docker image
+* `v0.0.1` -> this is the version of our docker image
 * **Now Push Our Images into Docker Hub**
 * `docker push excelazmin/ipd-web:v0.0.1` 
 * `docker push excelazmin/ipd-api:v0.0.1`
