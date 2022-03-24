@@ -1,0 +1,50 @@
+version: "3.7"
+
+services:
+
+  sqlserverdb:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name : sqlserverdb
+    environment:
+      - SA_PASSWORD=mypass
+      - ACCEPT_EULA=Y
+    ports:
+      - "1437:1433"
+    volumes:
+      - ipd_apps_data:/var/opt/mssql
+    networks:
+      - ipd-network
+  ipd-api:
+    image: ${DOCKER_REGISTRY-}ipdapi
+    build:
+      context: .
+      dockerfile: IPD.Api/Dockerfile
+    environment:
+       DB_SERVER : "127.0.0.1"
+       DB_PORT : "1437"
+       DB_USER : "SA"
+       PASSWORD : "mypass"
+       DATABASE_NAME : "CMIS.IPD"
+       ASPNETCORE_ENVIRONMENT: Development
+    ports:
+       - "8032:80"
+    depends_on:
+       - sqlserverdb  
+    networks:
+       - ipd-network   
+  ipd-web:
+    image: ${DOCKER_REGISTRY-}ipdweb
+    build:
+      context: .
+      dockerfile: IPD.Web/Dockerfile
+    environment:
+       ASPNETCORE_ENVIRONMENT: Development
+    ports:
+      - "8033:80" 
+    networks:
+      - ipd-network
+networks:
+  ipd-network:
+    name: bridge
+volumes:
+  ipd_apps_data:    
