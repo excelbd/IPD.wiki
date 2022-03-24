@@ -17,9 +17,9 @@
 
 ![image](https://user-images.githubusercontent.com/92359442/159843303-7c8e4868-81f9-45c1-aadf-3dffe21fb100.png)
 
-## Congratulations!! you successfully done everything.
+## Congratulations!! you have successfully done everything.
 
-* ** Visit your domain `ipd.example.com`
+* **Visit your domain `ipd.example.com`**
 
 ![image](https://user-images.githubusercontent.com/92359442/159843662-b34de9fb-4aca-4468-ab2d-977dfecbad68.png)
 
