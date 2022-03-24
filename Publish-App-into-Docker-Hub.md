@@ -29,4 +29,4 @@
 * `docker push excelazmin/ipd-api:v0.0.1`
 
 
-[Next](https://github.com/excelbd/IPD/wiki/Production-Setup#)
+[Next](https://github.com/excelbd/IPD/wiki/Deploy-App)
