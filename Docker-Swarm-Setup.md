@@ -35,4 +35,4 @@
 
 
 
-[Next](https://github.com/excelbd/IPD/wiki/Portainer-Setup)
+[Next](https://github.com/excelbd/IPD/wiki/Traefik-Setup)
