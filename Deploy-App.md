@@ -9,7 +9,7 @@
 * `Stacks > Add Stacks > ipd-apps`
 * **Add the yml configuration from [here](https://github.com/excelbd/IPD/wiki/ipd-apps-yml-file)**
 * **Use environment variable**
-* `SITES` `ipd.example.com`
+* `SITE` `ipd.example.com`
 
 ![image](https://user-images.githubusercontent.com/92359442/159842827-735306e4-8137-4359-9d75-c3db854041c5.png)
 
