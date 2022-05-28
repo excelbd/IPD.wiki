@@ -62,7 +62,7 @@
 * Past the following Coder from [here](https://github.com/excelbd/IPD/wiki/Dockerfile-For-API)
 * Save & Exit
 
-## Secondly we will Configure API Section of our application
+## Secondly we will Configure WEB Section of our application
 
 
 * `cd IPD.Web`
