@@ -42,6 +42,22 @@ builder.Services.AddDbContext<DataContext>(x => x.UseSqlServer(ServerUrl));
 * Change environment `"ASPNETCORE_ENVIRONMENT": "Production"`
 * Save and Exit
 
+**Create a Json File for Production**
+* `touch appsettings.Production.json`
+* `nano appsettings.Production.json`
+* `past the following code then save and exit`
+```
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+```
+
 # Create Docker file for Admin
 
 Make sure to file name should be like this `Dockerfile`
