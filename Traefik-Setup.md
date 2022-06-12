@@ -1,6 +1,6 @@
 ## Set up Traefik Proxy with HTTPS
 
-Ref.: [Docker Swarm Rocks](https://dockerswarm.rocks/traefik/) for Docker, Docker Swarm, Traefik & Portainer
+**Reference:** [Docker Swarm Rocks](https://dockerswarm.rocks/traefik/) for Docker, Docker Swarm, Traefik & Portainer
 
 ## Intro
 
