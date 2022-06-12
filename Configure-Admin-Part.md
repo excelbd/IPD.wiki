@@ -40,8 +40,7 @@ builder.Services.AddDbContext<DataContext>(x => x.UseSqlServer(ServerUrl));
 * `nano launchSettings.json`
 * Change ssl port `"sslPort":0`
 * Change environment `"ASPNETCORE_ENVIRONMENT": "Production"`
-
-**Save, Exit and back to Admin Apps root** `cd ..`
+*Save and Exit
 
 # Create Docker file for Admin
 
