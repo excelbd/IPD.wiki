@@ -6,6 +6,7 @@
 * [Portainer Setup](https://github.com/excelbd/IPD/wiki/Portainer-Setup)
 * [Configure Project API Part](https://github.com/excelbd/IPD/wiki/Configure-Project-API)
 * [Configure Project WEB Part](https://github.com/excelbd/IPD/wiki/Configure-Project-WEB)
+* [Configure Project Admin Part](https://github.com/excelbd/IPD/wiki/Configure-Admin-Part)
 * [Create Docker Image](https://github.com/excelbd/IPD/wiki/Create-Docker-Image)
 * [Publish App into Docker Hub](https://github.com/excelbd/IPD/wiki/Publish-App-into-Docker-Hub)
 * [Deploy WEB, API & SQL Server](https://github.com/excelbd/IPD/wiki/Deploy-App)
