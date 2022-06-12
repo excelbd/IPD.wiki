@@ -1,4 +1,4 @@
-**Ref:** [Docker Swarm Rocks](https://dockerswarm.rocks/) for Docker, Docker Swarm, Traefik & Portainer
+**Reference:** [Docker Swarm Rocks](https://dockerswarm.rocks/) for Docker, Docker Swarm, Traefik & Portainer
 
 **Note:**
 * All the commands shall be executed as sudo user
