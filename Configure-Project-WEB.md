@@ -46,5 +46,5 @@
 * Past the following Coder from [here](https://github.com/excelbd/IPD/wiki/Dockerfile-For-WEB)
 * Save & Exit
 
-[Next](https://github.com/excelbd/IPD/wiki/Create-Docker-Image)
+[Next](https://github.com/excelbd/IPD/wiki/Configure-Admin-Part)
 
