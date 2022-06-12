@@ -62,16 +62,16 @@ Now Save and exit
 * `nano appsettings.Production.json `
 * past the following code then save and exit
 ```
-{ 
-"Logging":{
- "LogLevel": { 
- "Default": "Information",
- "Microsoft.AspNetCore": "Warning" 
- }
-} 
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
 }
 ```
-
 
 ## Create Docker file for API
 **Make sure to file name should be like this `Dockerfile`**
